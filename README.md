@@ -4,6 +4,10 @@
 
 <h1 align="center">Marktub</h1>
 
+> [!IMPORTANT]
+> This project has been archived and is no longer maintained. The source
+> code and existing releases remain available for reference.
+
 <p align="center"><strong>Read, write and review technical Markdown in your own files.</strong></p>
 <p align="center">Offline · macOS and Linux · Free and open source</p>
 
